@@ -7,6 +7,7 @@ import Login from "./components/Login";
 import useCurrentUser from "./hooks/useCurrentUser";
 import Favorites from "./pages/Favorites";
 
+
 function App() {
   const {
     data: user,
@@ -24,6 +25,7 @@ function App() {
         <Route path="/recipe/:id" element={<RecipeDetails />} />
         <Route path="/login" element={<Login />} />
         <Route path="/favorites" element={<Favorites />} />
+  
       </Routes>
     </BrowserRouter>
   );

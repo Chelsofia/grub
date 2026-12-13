@@ -126,8 +126,9 @@ function Home({ user }) {
           </div>
         )}
 
+{!user && (
         <CallToAction />
-
+)}
         <section>
           <SearchBar
             search={search}

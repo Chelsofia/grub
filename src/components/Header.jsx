@@ -41,7 +41,7 @@ export default function Header() {
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMobileMenuOpen}
-         className="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-[#A8B89A] border border-[#A8B89A] text-[#354B35] hover:bg-[#DCE5D5] hover:border-[#DCE5D5] transition"
+          className="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-[#A8B89A] border border-[#A8B89A] text-[#354B35] hover:bg-[#DCE5D5] hover:border-[#DCE5D5] transition"
         >
           {isMobileMenuOpen ? (
             <svg
@@ -143,13 +143,13 @@ export default function Header() {
                       {user.email}
                     </p>
                   </div>
-                                          <Link
-  to="/favorites"
-  onClick={() => setIsOpen(false)}
-  className="block px-4 py-2 text-sm text-[var(--color-text)] hover:bg-[#A8B89A]/20"
->
-  My Favorites
-</Link>
+                  <Link
+                    to="/favorites"
+                    onClick={() => setIsOpen(false)}
+                    className="block px-4 py-2 text-sm text-[var(--color-text)] hover:bg-[#A8B89A]/20"
+                  >
+                    My Favorites
+                  </Link>
                   <button
                     type="button"
                     onClick={handleLogout}
@@ -157,7 +157,6 @@ export default function Header() {
                   >
                     Log out
                   </button>
-                  
                 </>
               ) : (
                 <Link
